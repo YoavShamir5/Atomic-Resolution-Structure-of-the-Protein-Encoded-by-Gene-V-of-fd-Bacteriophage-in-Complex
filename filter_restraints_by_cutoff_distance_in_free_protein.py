@@ -1,3 +1,10 @@
+"""filter_restraints_by_cutoff_distance_in_free_protein.py
+
+Step 4 of 9 in the ssNMR restraint analysis pipeline for the gVp-ssDNA structure (see README).
+Rules out possible assignments of the input distance restraints that
+correspond to distances larger than a user-defined cutoff in the free protein structure.
+"""
+
 import csv
 import sys
 from Bio.Data.IUPACData import protein_letters_3to1
