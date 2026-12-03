@@ -37,3 +37,9 @@ Described here are the main scripts and steps used for the data analysis pipelin
 9. analyze_by_cutoff_from_average_structure_after_Xplor_run.py - given a set of distance restraints that was provided to an Xplor run as well as
 the average of the k lowest energy structures of the Xplor run, rules out possible assignments further apart than some cutoff distance in the 
 average structure. 
+
+## Citing this work
+
+If you use the code in this repository, please cite:
+
+Shamir, Yoav, and Amir Goldbourt. "Atomic-Resolution structure of the protein encoded by gene V of Fd bacteriophage in complex with viral SsDNA determined by Magic-Angle spinning Solid-State NMR." Journal of the American Chemical Society 145.1 (2023): 300-310.
