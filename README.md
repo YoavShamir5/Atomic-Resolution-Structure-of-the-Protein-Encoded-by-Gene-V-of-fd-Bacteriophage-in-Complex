@@ -9,15 +9,13 @@ F-specific filamentous phages, elongated particles with circular single-stranded
 
 **Figure 3. (A)** The refined ensemble (10 structures, PDB ID 8ACZ) of ssDNA-bound gVp. The premature virion particle includes 8233 nucleotides and ∼2000 gVp protein subunits.**(B)** Rotation of the ensemble by 90° around the vertical axis. **(C)** Rotation of the ensemble by 270° around the vertical axis.
 
-## Analysis Scripts
-
 In this work, we developed a computational pipeline to decipher the most crucial distance restraints from ssNMR measurements of the biological system:
 
 <img width="2030" height="1739" alt="gvp_2" src="https://github.com/user-attachments/assets/805c4385-c9f9-4ed3-8aa3-bf72382ec597" />
 
 **Figure 2**. Solid-state NMR spectra depicting structurally informative unambiguous distance restraints. **(A)** DARR spectrum of sparsely (1,3-13C-glycerol) labeled gVp acquired with a mixing time of 300 ms. **(B)** DARR spectrum of fully labeled gVp acquired with a mixing time of 100 ms. **(C)** CHHC spectrum of sparsely labeled gVp acquired with a mixing time of 300 μs. All three spectra were apodized with a squared cosine bell function in both dimensions, and the lowest contour level was set to a signal-to-noise ratio of 7. **(D)** Unambiguous long-range distance restraints provided as input to the refinement step plotted as black lines on the ensemble-average structure.
 
-
+## Analysis Scripts
 
 Described here are the main scripts and steps used for the data analysis pipeline of the raw ssNMR data, enabling the elucidation of structure of ssDNA-bound gVp in fd phage:
 
