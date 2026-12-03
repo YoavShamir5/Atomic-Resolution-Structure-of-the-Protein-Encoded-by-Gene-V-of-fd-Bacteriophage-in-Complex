@@ -7,7 +7,7 @@ F-specific filamentous phages, elongated particles with circular single-stranded
 
 <img width="2100" height="749" alt="gvp_1" src="https://github.com/user-attachments/assets/33353ce0-a163-4a67-b0d9-4f3287431387" />
 
-**Figure 3. (A)** The refined ensemble (10 structures, PDB ID 8ACZ) of ssDNA-bound gVp. The premature virion particle includes 8233 nucleotides and ∼2000 gVp protein subunits.** (B) **Rotation of the ensemble by 90° around the vertical axis. **(C)** Rotation of the ensemble by 270° around the vertical axis.
+**Figure 3. (A)** The refined ensemble (10 structures, PDB ID 8ACZ) of ssDNA-bound gVp. The premature virion particle includes 8233 nucleotides and ∼2000 gVp protein subunits.**(B)** Rotation of the ensemble by 90° around the vertical axis. **(C)** Rotation of the ensemble by 270° around the vertical axis.
 
 ## Analysis Scripts
 
