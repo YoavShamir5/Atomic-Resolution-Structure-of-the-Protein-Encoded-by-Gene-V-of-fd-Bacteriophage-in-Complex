@@ -9,8 +9,6 @@ F-specific filamentous phages, elongated particles with circular single-stranded
 
 Described here are the main scripts and steps used for the data analysis pipeline of the raw ssNMR data, enabling the elucidation of structure of ssDNA-bound gVp in fd phage:
 
-Python Scripts used in the paper Atomic-Resolution Structure of the Protein Encoded by Gene V of fd Bacteriophage in Complex with Viral ssDNA Determined by Magic-Angle Spinning Solid-State NMR
-
 1. remove_spinning_sidebands.py - remove peaks attributed to the first spinning sideband from Sparky peak lists provided as input.
 2. generate_restraints_from_peak_lists.py - generate Ambiguous Distance Restraints based on input peak lists an user-provided parameters.
 3. aggregate_fully_and_sparse_restraints.py - provided with two sets of generated restraints, one from fully labeled data and the other 
