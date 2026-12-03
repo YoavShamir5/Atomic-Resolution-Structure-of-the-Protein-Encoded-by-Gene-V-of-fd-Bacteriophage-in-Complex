@@ -1,3 +1,10 @@
+"""generate_restraints_from_peak_lists.py
+
+Step 2 of 9 in the ssNMR restraint analysis pipeline for the gVp-ssDNA structure (see README).
+Generates Ambiguous Distance Restraints from the input peak lists
+and user-provided parameters.
+"""
+
 import sys
 import numpy as np
 import re
