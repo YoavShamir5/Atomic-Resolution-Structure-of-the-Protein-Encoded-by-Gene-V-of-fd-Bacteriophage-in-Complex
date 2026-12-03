@@ -1,3 +1,10 @@
+"""analyze_dihedral_violations_after_Xplor_run.py
+
+Step 7 of 9 in the ssNMR restraint analysis pipeline for the gVp-ssDNA structure (see README).
+Given the torsion angle restraints provided to an Xplor run and the Xplor
+statistics output, rules out restraints violated beyond a user-defined cutoff.
+"""
+
 import csv 
 import sys 
 
