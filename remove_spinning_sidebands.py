@@ -1,3 +1,10 @@
+"""remove_spinning_sidebands.py
+
+Step 1 of 9 in the ssNMR restraint analysis pipeline for the gVp-ssDNA structure (see README).
+Removes peaks attributed to the first spinning sideband from the
+Sparky peak lists provided as input.
+"""
+
 import numpy as np
 import matplotlib.pyplot as plt 
 import sys
