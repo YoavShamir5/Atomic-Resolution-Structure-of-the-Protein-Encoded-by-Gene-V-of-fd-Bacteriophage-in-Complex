@@ -42,4 +42,15 @@ average structure.
 
 If you use the code in this repository, please cite:
 
-Shamir, Yoav, and Amir Goldbourt. "Atomic-Resolution structure of the protein encoded by gene V of Fd bacteriophage in complex with viral SsDNA determined by Magic-Angle spinning Solid-State NMR." Journal of the American Chemical Society 145.1 (2023): 300-310.
+```bibtex
+@article{shamir2023atomic,
+  title={Atomic-Resolution structure of the protein encoded by gene V of Fd bacteriophage in complex with viral SsDNA determined by Magic-Angle spinning Solid-State NMR},
+  author={Shamir, Yoav and Goldbourt, Amir},
+  journal={Journal of the American Chemical Society},
+  volume={145},
+  number={1},
+  pages={300--310},
+  year={2023},
+  publisher={ACS Publications}
+}
+```
