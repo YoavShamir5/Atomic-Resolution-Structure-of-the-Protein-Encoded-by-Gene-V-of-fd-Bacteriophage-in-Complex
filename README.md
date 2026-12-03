@@ -1,5 +1,6 @@
 # **Atomic-Resolution Structure of the Protein Encoded by Gene V of fd Bacteriophage in Complex with Viral ssDNA Determined by Magic-Angle Spinning Solid-State NMR**
 
+Read the paper: [Atomic-Resolution Structure of the Protein Encoded by Gene V of fd Bacteriophage in Complex with Viral ssDNA Determined by Magic-Angle Spinning Solid-State NMR](https://doi.org/10.1021/jacs.2c09957)
 
 ## Overview
 
