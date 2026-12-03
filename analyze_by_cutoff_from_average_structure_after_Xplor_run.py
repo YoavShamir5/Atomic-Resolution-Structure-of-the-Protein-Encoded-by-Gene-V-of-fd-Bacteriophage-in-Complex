@@ -1,3 +1,11 @@
+"""analyze_by_cutoff_from_average_structure_after_Xplor_run.py
+
+Step 9 of 9 in the ssNMR restraint analysis pipeline for the gVp-ssDNA structure (see README).
+Given the distance restraints provided to an Xplor run and the average of
+the k lowest-energy structures, rules out possible assignments further apart
+than a cutoff distance in the average structure.
+"""
+
 import csv
 import sys
 from Bio.Data.IUPACData import protein_letters_3to1
