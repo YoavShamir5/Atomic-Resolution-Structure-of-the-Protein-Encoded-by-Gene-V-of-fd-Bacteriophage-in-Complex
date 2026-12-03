@@ -1,3 +1,10 @@
+"""rule_out_potential_single_bond_restraints.py
+
+Step 5 of 9 in the ssNMR restraint analysis pipeline for the gVp-ssDNA structure (see README).
+Rules out any input distance restraint that includes one or more
+single-bond contacts in its list of possible assignments.
+"""
+
 import csv
 import sys
 from Bio.Data.IUPACData import protein_letters_3to1
