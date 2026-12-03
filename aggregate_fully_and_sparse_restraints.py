@@ -1,3 +1,9 @@
+"""aggregate_fully_and_sparse_restraints.py
+
+Step 3 of 9 in the ssNMR restraint analysis pipeline for the gVp-ssDNA structure (see README).
+Given two sets of generated restraints, one from fully labeled data and
+one from sparsely labeled data, produces an aggregated set of distance restraints.
+"""
 
 import json
 import csv
