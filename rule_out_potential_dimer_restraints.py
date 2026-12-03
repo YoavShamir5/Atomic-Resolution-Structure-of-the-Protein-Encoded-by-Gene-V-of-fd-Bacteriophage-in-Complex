@@ -1,3 +1,12 @@
+"""rule_out_potential_dimer_restraints.py
+
+Step 6 of 9 in the ssNMR restraint analysis pipeline for the gVp-ssDNA structure (see README).
+Measures distances in the free protein homodimer and rules out restraints
+with one or more possible assignments matching a short (by a cutoff)
+inter-monomer distance in the free homodimer.
+"""
+
+
 import csv
 import sys
 from Bio.Data.IUPACData import protein_letters_3to1
