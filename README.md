@@ -4,8 +4,9 @@
 ## Overview
 
 F-specific filamentous phages, elongated particles with circular single-stranded DNA encased in a symmetric protein capsid, undergo an intermediate step, where thousands of homodimers of a non-structural protein, gVp, bind to newly synthesized strands of DNA, preventing further DNA replication and preparing the circular genome in an elongated conformation for assembly of a new virion structure at the membrane. While the structure of the free homodimer is known, the ssDNA-bound conformation has yet to be determined. We report an atomic-resolution structure of the gVp monomer bound to ssDNA of fd phage in the nucleoprotein complex elucidated via magic-angle spinning solid-state NMR. The model presents significant conformational changes with respect to the free form. These modifications facilitate the binding mechanism and possibly promote cooperative binding in the assembly of the gVp–ssDNA complex.
-<img width="2100" height="749" alt="gvp_1" src="https://github.com/user-attachments/assets/33353ce0-a163-4a67-b0d9-4f3287431387" />
 
+<img width="2100" height="749" alt="gvp_1" src="https://github.com/user-attachments/assets/33353ce0-a163-4a67-b0d9-4f3287431387" />
+<sub>** Figure 3.(A)** The refined ensemble (10 structures, PDB ID 8ACZ) of ssDNA-bound gVp. The premature virion particle includes 8233 nucleotides and ∼2000 gVp protein subunits. The four main loops are colored as in Figure 1. **(B)** Rotation of the ensemble by 90° around the vertical axis. (C) Rotation of the ensemble by 270° around the vertical axis. <sub>
 ## Analysis Scripts
 
 Described here are the main scripts and steps used for the data analysis pipeline of the raw ssNMR data, enabling the elucidation of structure of ssDNA-bound gVp in fd phage:
